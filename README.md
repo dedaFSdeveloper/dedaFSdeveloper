@@ -59,7 +59,6 @@ Construyo sistemas que los negocios usan todos los días: asistentes de WhatsApp
 | [crm-whatsapp-api](https://github.com/dedaFSdeveloper/crm-whatsapp-api) | CRM to manage AI-powered WhatsApp chatbots, WhatsApp-native UI | Node.js, WhatsApp Business API, LLM |
 | [github-mcp-server](https://github.com/dedaFSdeveloper/github-mcp-server) | MCP server so AI agents operate on GitHub (repos, issues, PRs) in natural language. 30 tests | TypeScript, Node.js, Octokit, Zod, Vitest |
 | [task-manager](https://github.com/dedaFSdeveloper/task-manager) | Task SPA with auth and email notifications — [live demo](https://proyecto-m4-ezequiel-molinari.vercel.app) | React, TypeScript, Firebase, AWS SES, Vitest |
-| [inventario-django](https://github.com/dedaFSdeveloper/inventario-django) | Inventory management app | Django, Python |
 | [ai-character-chat](https://github.com/dedaFSdeveloper/ai-character-chat) | Chat with fictional characters using Google Gemini — [live demo](https://proyecto-m3-ezequiel-molinari-ycvj.vercel.app) | Node.js, Gemini, Vercel |
 | [gestion-productos](https://github.com/dedaFSdeveloper/gestion-productos) | Product management REST API with CRUD, search, stock. 20 unit tests + CI | NestJS, TypeORM, PostgreSQL, Jest |
 | [ai-sales-chat-prototype](https://github.com/dedaFSdeveloper/ai-sales-chat-prototype) | Conversational AI sales assistant prototype — [live demo](https://llmtesting.vercel.app) | Next.js, Gemini |
